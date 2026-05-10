@@ -1,0 +1,27 @@
+# Maven
+target/
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VS Code
+.vscode/
+
+# Compiled files
+*.class
+out/
+build/
+
+# Application data
+data/
+*.dat
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
